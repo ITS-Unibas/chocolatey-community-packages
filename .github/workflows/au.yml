@@ -8,9 +8,6 @@ on:
       forced_packages:
         description: The list of packages to forcibly update (like "pkg1:ver1 pkg2")
         required: false
-  schedule:
-    - cron:  '17 4-17 * * *'
-
 jobs:
   auto_update:
     runs-on: windows-latest
