@@ -7,11 +7,11 @@ $packageArgs = @{
   packageName    = $packageName
   unzipLocation  = $toolsDir
   fileType       = 'EXE'
-  url            = 'https://cellprofiler-releases.s3.amazonaws.com/CellProfiler-Windows-4.2.8.exe'
+  url            = 'https://cellprofiler-releases.s3.amazonaws.com/CellProfiler-Windows-4.2.9.exe'
   silentArgs     = '/VERYSILENT /NORESTART /NOCANCEL'
   validExitCodes = @(0)
   softwareName   = 'Cellprofiler*'
-  checksum       = 'fb60b2574f19db1171bb45044dd1c01ec3443a025f78ad6f0a7c5fa8e7e88c56'
+  checksum       = '2e5fec7aaa5692b2406a468d2915d675fe658ef1f8862a1a3c4f0cc3ae89c56f'
   checksumType   = 'sha256'
 }
 
